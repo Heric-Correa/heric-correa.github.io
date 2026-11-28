@@ -66,12 +66,25 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
  .hero { grid-template-columns:minmax(0,1fr) 145px; gap:1.5rem; padding:2rem 1.3rem; }
  section { padding:2.3rem 0; }
 }
-@media(max-width:520px) {
- .hero { grid-template-columns:1fr; gap:1.7rem; padding:1.7rem 1.2rem; }
- .profile-pic { grid-row:1; width:135px; }
- .hero > div:first-child::before { inset:-.75rem -1.2rem -1.7rem; }
- .hero h1 { font-size:2.5rem; }
- section h2 { font-size:1.7rem; }
+/* Phone layout: introduction first, portrait below; desktop remains unchanged. */
+@media(max-width:600px) {
+ nav { padding:.65rem 20px; }
+ .menu-toggle { min-width:44px; min-height:44px; }
+ .container { padding:1rem 20px 0; }
+ .hero { grid-template-columns:minmax(0,1fr); gap:1.5rem; padding:1.75rem .75rem 1.5rem; text-align:center; }
+ .hero > div:first-child { min-width:0; }
+ .hero h1 { font-size:clamp(2rem,8.5vw,2.6rem); line-height:1.2; margin-bottom:.6rem; }
+ .hero .position { font-size:.95rem; }
+ .hero .subtitle { font-size:.88rem; line-height:1.75; margin-inline:auto; }
+ .quick-links { justify-content:center; gap:1.4rem; margin-top:1rem; }
+ .quick-links a { display:inline-flex; align-items:center; min-height:44px; }
+ .profile-pic { grid-row:auto; width:clamp(140px,42vw,175px); justify-self:center; }
+ .hero > div:first-child::before { inset:-1.75rem -.75rem -.7rem; background-image:linear-gradient(to bottom, transparent 20%, var(--bg-color) 100%), url('assets/fundo-header.png'); }
+ section { padding:2rem 0; }
+ section h2 { font-size:1.65rem; margin-bottom:1.2rem; }
+ .publication-list strong { font-size:1.04rem; }
+ .publication-list .paper-links a { min-height:44px; display:inline-flex; align-items:center; }
+ #contact a { overflow-wrap:anywhere; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
