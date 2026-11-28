@@ -8,233 +8,160 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
     
     <style>
-        :root {
-            --primary-color: #1a1a1a;
-            --text-color: #333333;
-            --bg-color: #fdf6e3;
-            --secondary-bg: #f9f9f9;
-            --accent-color: #0056b3; 
-            --border-color: #e0e0e0;
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-
-        body {
-            font-family: 'Open Sans', sans-serif;
-            color: var(--text-color);
-            line-height: 1.7;
-            background-color: var(--bg-color);
-        }
-
-        h1, h2, h3, h4 {
-            font-family: 'Lora', serif;
-            color: var(--primary-color);
-            font-weight: 600;
-        }
-
-        a {
-            color: var(--accent-color);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        a:hover { color: #003d82; text-decoration: underline; }
-
-        nav {
-            display: flex; justify-content: space-between; align-items: center;
-            padding: 1.5rem 5%; background-color: var(--bg-color);
-            position: sticky; top: 0; z-index: 1000;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .nav-logo {
-            font-family: 'Lora', serif; font-size: 1.25rem; font-weight: 600;
-            color: var(--primary-color); text-decoration: none;
-        }
-
-        .nav-links { list-style: none; display: flex; gap: 2rem; }
-        .nav-links a { color: var(--text-color); font-size: 0.95rem; font-weight: 600; text-transform: uppercase; }
-        .nav-links a:hover { color: var(--accent-color); text-decoration: none; }
-
-        .container { max-width: 850px; margin: 0 auto; padding: 3rem 5%; }
-
-      
-        .hero { 
-            text-align: center; 
-            padding: 6rem 1rem;
-            background-image: url('assets/fundo-header.png');
-            background-size: cover;
-            background-position: center;
-        }
-        .hero h1 { font-size: 3rem; margin-bottom: 0.5rem; }
-        .hero .subtitle { font-size: 1.1rem; color: #666; letter-spacing: 1px; }
-        
-        
-        section { padding: 2.5rem 0; border-bottom: 1px solid var(--border-color); }
-        section:last-of-type { border-bottom: none; }
-        section h2 { font-size: 2rem; margin-bottom: 1.5rem; }
-
-        .about-grid { display: grid; grid-template-columns: 2.5fr 1fr; gap: 3rem; align-items: start; }
-        .about-text p { margin-bottom: 1.2rem; }
-        .profile-pic img { width: 100%; max-width: 250px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-
-        .btn-group { margin-top: 2rem; display: flex; gap: 1rem; }
-        .btn { display: inline-block; padding: 0.6rem 1.5rem; background-color: var(--primary-color); color: #fff; border-radius: 4px; font-weight: 600; font-size: 0.9rem; transition: all 0.3s ease; }
-        .btn:hover { background-color: var(--accent-color); color: #fff; text-decoration: none; }
-        .btn-outline { background-color: transparent; color: var(--primary-color); border: 1px solid var(--primary-color); }
-        .btn-outline:hover { background-color: var(--primary-color); color: #fff; }
-
-        ul.custom-list { list-style-type: square; padding-left: 1.2rem; margin-bottom: 1.2rem; }
-        ul.custom-list li { margin-bottom: 0.5rem; }
-
-        footer { text-align: center; padding: 2rem; background-color: var(--secondary-bg); font-size: 0.9rem; color: #777; border-top: 1px solid var(--border-color); }
-
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .about-grid { grid-template-columns: 1fr; gap: 2rem; }
-            .profile-pic { order: -1; text-align: center; }
-            .profile-pic img { margin: 0 auto; }
-            .hero h1 { font-size: 2.2rem; }
-        }
-
-.menu-toggle {
-    display: none; /* Hidden on desktop computers */
-    background: none;
-    border: none;
-    font-size: 1.8rem;
-    cursor: pointer;
-    color: var(--primary-color);
+:root { --primary-color:#252525; --text-color:#353935; --bg-color:#FAF8F3; --secondary-bg:#F2F0E9; --accent-color:#245C70; --border-color:#DDDCD4; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scroll-padding-top:100px; }
+body { font-family:'Open Sans',sans-serif; color:var(--text-color); line-height:1.8; background:var(--bg-color); }
+h1,h2,h3,h4 { font-family:'Lora',serif; color:var(--primary-color); font-weight:600; line-height:1.3; }
+a { color:var(--accent-color); text-decoration:none; text-underline-offset:4px; }
+a:hover { text-decoration:underline; }
+a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid var(--accent-color); outline-offset:5px; }
+nav { display:flex; justify-content:space-between; align-items:center; gap:1.5rem; padding:1.2rem max(5%,calc((100% - 1000px)/2)); background:var(--bg-color); position:sticky; top:0; z-index:100; border-bottom:1px solid var(--border-color); }
+.logo a { font-family:'Lora',serif; font-weight:600; font-size:1.15rem; color:var(--primary-color); white-space:nowrap; }
+.nav-links { list-style:none; display:flex; gap:1.65rem; }
+.nav-links a { color:var(--text-color); font-size:.88rem; font-weight:600; }
+.nav-links a:hover { color:var(--accent-color); }
+.container { max-width:1000px; margin:auto; padding:2.5rem 32px 1rem; }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) 210px; gap:2.5rem; align-items:center; padding:3rem 2rem; background-image:url('assets/fundo-header.png'); background-size:cover; background-position:center; }
+.hero h1 { font-size:clamp(2.5rem,5vw,3.5rem); letter-spacing:-.04em; margin-bottom:.6rem; }
+.hero .position { color:var(--accent-color); font-size:1.05rem; font-weight:600; margin-bottom:.8rem; }
+.hero .subtitle { max-width:480px; font-size:.97rem; line-height:1.8; }
+.profile-pic img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; box-shadow:0 5px 20px #25252514; }
+.quick-links { display:flex; flex-wrap:wrap; gap:1.4rem; margin-top:1.6rem; font-size:.9rem; font-weight:600; }
+.quick-links a { border-bottom:1px solid var(--accent-color); padding-bottom:2px; }
+section { padding:3rem 0; border-bottom:1px solid var(--border-color); }
+section:last-of-type { border-bottom:0; }
+section h2 { font-size:1.9rem; margin-bottom:1.5rem; letter-spacing:-.02em; }
+section h3 { font-size:1.2rem; margin:1.8rem 0 1rem; }
+.about-text { max-width:760px; }
+.about-text p { margin-bottom:1rem; }
+.name-note { color:#60645F; font-size:.88rem; }
+.name-details { font-size:.84rem; color:#60645F; margin-top:-.4rem; }
+.name-details summary { cursor:pointer; width:fit-content; color:var(--accent-color); }
+.name-details p { margin-top:.6rem; }
+ul.custom-list { list-style-type:square; padding-left:1.2rem; margin:1rem 0 1.5rem; }
+ul.custom-list li { margin-bottom:.8rem; }
+.publication-list { list-style:none; padding:0; margin:0 0 1.8rem; }
+.publication-list li { padding:1.2rem 0; border-bottom:1px solid var(--border-color); }
+.publication-list li:last-child { border-bottom:0; }
+.publication-list strong { display:block; font-family:'Lora',serif; font-weight:600; font-size:1.09rem; line-height:1.55; margin-bottom:.4rem; }
+.publication-list .paper-meta { font-size:.9rem; color:#60645F; }
+.publication-list .paper-links { margin-top:.5rem; font-size:.85rem; font-weight:600; }
+.publication-list .paper-links a { display:inline-block; border-bottom:1px solid var(--border-color); }
+.category-label { font-size:.82rem; font-weight:600; color:#60645F; margin-top:1.25rem; }
+#conferences > strong { display:block; margin-top:1.5rem; font-family:'Lora',serif; font-size:1.1rem; }
+#contact p { line-height:2; }
+footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); font-size:.8rem; color:#60645F; border-top:1px solid var(--border-color); }
+.menu-toggle { display:none; background:none; border:0; font-size:1.6rem; cursor:pointer; color:var(--primary-color); padding:.25rem; }
+@media(max-width:768px) {
+ nav { padding:.9rem 24px; }
+ .menu-toggle { display:block; }
+ .nav-links { display:none; position:absolute; top:100%; left:0; width:100%; flex-direction:column; gap:0; padding:.6rem 24px 1rem; background:var(--bg-color); border-bottom:1px solid var(--border-color); box-shadow:0 8px 14px #25252508; }
+ .nav-links.active { display:flex; }
+ .nav-links a { display:block; padding:.6rem 0; }
+ .container { padding:1.5rem 24px 0; }
+ .hero { grid-template-columns:minmax(0,1fr) 145px; gap:1.5rem; padding:2rem 1.3rem; }
+ section { padding:2.3rem 0; }
 }
-
-@media (max-width: 768px) {
-    .navbar {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        position: relative;
-        padding: 1rem;
-    }
-
-    .menu-toggle {
-        display: block; /* Shows the ☰ button on mobile screens */
-    }
-
-    .nav-links {
-        display: none; /* Hides the link list by default on mobile */
-        flex-direction: column;
-        width: 100%;
-        background-color: var(--secondary-bg); /* Matches your paper background style */
-        position: absolute;
-        top: 100%; /* Drops the menu right underneath the header row */
-        left: 0;
-        padding: 1rem 0;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-        z-index: 1000;
-    }
-
-    .nav-links li {
-        text-align: center;
-        margin: 0.8rem 0;
-    }
-
-    /* Displays the menu when activated via JavaScript */
-    .nav-links.active {
-        display: flex;
-    }
+@media(max-width:520px) {
+ .hero { grid-template-columns:1fr; gap:1.7rem; padding:1.7rem 1.2rem; }
+ .profile-pic { grid-row:1; width:135px; }
+ .hero h1 { font-size:2.5rem; }
+ section h2 { font-size:1.7rem; }
 }
-    </style>
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
 </head>
 <body>
 
     <nav class="navbar">
     <div class="logo"><a href="#">Heric Corrêa</a></div>
-    <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false" onclick="toggleMenu()">
         ☰
     </button>
     <ul class="nav-links" id="nav-links">
         <li><a href="#about" onclick="toggleMenu()">About</a></li>
         <li><a href="#research" onclick="toggleMenu()">Research</a></li>
-        <li><a href="#ensino" onclick="toggleMenu()">Ensino</a></li>
-        <li><a href="#conferences" onclick="toggleMenu()">Conferences etc</a></li>
+        <li><a href="#ensino" onclick="toggleMenu()">Teaching</a></li>
+        <li><a href="#conferences" onclick="toggleMenu()">Activities</a></li>
         <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
     </ul>
 </nav>
     
-  <!--  <nav>
-        <a href="#" class="nav-logo">Heric Corrêa</a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#teaching">Ensino</a></li>
-            <li><a href="#Conferences etc">Conferences etc</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav> -->
+
 
     <main class="container">
         
         <header class="hero">
-            <h1>Heric Corrêa</h1>
-            <p class="subtitle">Dynamical Systems • Ergodic Theory • Geometry & Topology</p>
+            <div>
+                <h1>Heric Corrêa</h1>
+                <p class="position">PhD candidate at IMPA</p>
+                <p class="subtitle">Dynamical Systems · Ergodic Theory<br>Geometry &amp; Topology</p>
+                <div class="quick-links" aria-label="Quick links">
+                    <a href="" target="_blank">CV</a>
+                    <a href="#research">Research</a>
+                    <a href="mailto:correaheric2@gmail.com">Email</a>
+                </div>
+            </div>
+            <div class="profile-pic">
+                <img src="assets/fotoheric.jpeg" alt="Heric Corrêa" width="250" height="250">
+            </div>
         </header>
 
         <section id="about">
             <h2>About Me</h2>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>I am PhD candidate at IMPA under the guidance of <a href="https://w3.impa.br/~alejandro/" target ="_blank"> Alejandro Kocsard </a> with broad interests in Dynamical Systems, Ergodic theory and Low-dimensional Topology & Geometry. </p> 
-                    <p>Previously, I obtained my Master's degree at the Universidade Federal do Rio de Janeiro (UFRJ), where I worked with <a href="https://sites.google.com/view/gelfert" target="_blank">Katrin Gelfert </a>, and my Bachelor's degree at the Universidade Federal de Minas Gerais (UFMG). </p> 
-                    <p>My name is pronounced exactly like "Eric". My full name is Heric Corrêa da Silva, incorporating the surnames of both my father (Corrêa) and my mother (da Silva). Professionally, I go by Heric Corrêa.</p>
-                    <div class="btn-group">
-                         <a href="" class="btn" target="_blank">Download CV</a>
-                       <!--  <a href="assets/CV_HericCorrea.pdf" class="btn" target="_blank">Download CV</a> -->
-                       <!-- <a href="assets/thesis.pdf" class="btn btn-outline" target="_blank">PhD Thesis</a> -->
-                    </div>
-                </div>
-                <div class="profile-pic">
-                    <img src="assets/fotoheric.jpeg" alt="Profile Photo">
-                </div>
+            <div class="about-text">
+                <p>I am a PhD candidate at IMPA under the guidance of <a href="https://w3.impa.br/~alejandro/" target="_blank">Alejandro Kocsard</a>. My research interests lie in dynamical systems and ergodic theory, with a focus on rotation theory and the dynamics of surface homeomorphisms.</p>
+                <p>Previously, I obtained my Master's degree at the Universidade Federal do Rio de Janeiro (UFRJ), where I worked with <a href="https://sites.google.com/view/gelfert" target="_blank">Katrin Gelfert</a>, and my Bachelor's degree at the Universidade Federal de Minas Gerais (UFMG).</p>
+                <p class="name-note">My name is pronounced exactly like “Eric”.</p>
+                <details class="name-details">
+                    <summary>A note on my name</summary>
+                    <p>My full name is Heric Corrêa da Silva, incorporating the surnames of both my father (Corrêa) and my mother (da Silva). Professionally, I go by Heric Corrêa.</p>
+                </details>
             </div>
         </section>
 
         <section id="research">
             <h2>Research</h2>
             <h3>Submitted</h3>
-            <ul class="custom-list">
+            <ul class="publication-list">
                 <li>
-                    <strong>"Bounded Vertical Deviations and Irrational Circle Factors"</strong> <br>
-                    Joint with <a href="https://w3.impa.br/~alejandro/">Alejandro Kocsard</a> , <em>ArXiv</em> [<a href="https://arxiv.org/abs/2609.11627">Link</a>].
+                    <strong>Bounded Vertical Deviations and Irrational Circle Factors</strong>
+                    <div class="paper-meta">With <a href="https://w3.impa.br/~alejandro/">Alejandro Kocsard</a></div>
+                    <div class="paper-links"><a href="https://arxiv.org/abs/2609.11627">arXiv</a></div>
                 </li>
                 <li>
-                    <strong>"Minimal dynamics with polynomial and intermediate complexity"</strong> <br>
-                    Joint with <a href="https://sites.google.com/view/lacerda">Gabriel Lacerda</a> , <em>ArXiv</em> [<a href="http://arxiv.org/abs/2611.13420">Link</a>].
+                    <strong>Minimal dynamics with polynomial and intermediate complexity</strong>
+                    <div class="paper-meta">With <a href="https://sites.google.com/view/lacerda">Gabriel Lacerda</a></div>
+                    <div class="paper-links"><a href="http://arxiv.org/abs/2611.13420">arXiv</a></div>
                 </li>
             </ul>
             <h3>Published</h3>
-            <p>Small papers:</p>
-            <ul class="custom-list">
+            <p class="category-label">Short papers</p>
+            <ul class="publication-list">
                 <li>
-                    <strong>"Polynomial Entropy and Rotation sets"</strong> <br>
-                    <em>Arch. Math. </em>, 2026 [<a href="https://doi.org/10.1007/s00013-026-02286-3">Link</a>] 
+                    <strong>Polynomial Entropy and Rotation sets</strong>
+                    <div class="paper-meta"><em>Arch. Math. </em>, 2026</div>
+                    <div class="paper-links"><a href="https://doi.org/10.1007/s00013-026-02286-3">Journal article</a></div>
                 </li>
             </ul>
-             <p>Undergraduate Research Papers (In Portuguese):</p>
-            <ul class="custom-list">
+             <p class="category-label">Undergraduate research papers · In Portuguese</p>
+            <ul class="publication-list">
                 <li>
-                    <strong>"Equidistribuição e Lei de Benford em Progressões Geométricas."</strong> <br>
-                    <em>Revista de Matemática de Ouro Preto</em>, 2022. 
-                    [<a href="https://periodicos.ufop.br/rmat/article/view/5576">Link</a>] <!--[<a href="#">PDF</a>] -->
+                    <strong>Equidistribuição e Lei de Benford em Progressões Geométricas.</strong>
+                    <div class="paper-meta"><em>Revista de Matemática de Ouro Preto</em>, 2022</div>
+                    <div class="paper-links"><a href="https://periodicos.ufop.br/rmat/article/view/5576">Journal article</a></div>
                 </li>
                  <li>
-                    <strong>"Sobre a Existência de Medidas Invariantes que Minimizam a Ação de Mather."</strong> <br>
-                    <em>Revista de Matemática de Ouro Preto</em>, 2022. 
-                    [<a href="https://periodicos.ufop.br/rmat/article/view/5132">Link</a>] <!--[<a href="#">PDF</a>]-->
+                    <strong>Sobre a Existência de Medidas Invariantes que Minimizam a Ação de Mather.</strong>
+                    <div class="paper-meta"><em>Revista de Matemática de Ouro Preto</em>, 2022</div>
+                    <div class="paper-links"><a href="https://periodicos.ufop.br/rmat/article/view/5132">Journal article</a></div>
                 </li>
             </ul>
         </section>
 
         <section id="ensino">
-            <h2>Ensino</h2>
+            <h2>Teaching</h2>
             <p>Below is a directory of my current and past courses (all of them in Portuguese until now). Course materials, syllabi, and problem sets can be found on their respective pages.</p>
            
             <ul class="custom-list">
@@ -303,23 +230,21 @@
 
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if(target) {
-                    window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' });
-                }
-            });
+        const navLinks = document.getElementById('nav-links');
+        const menuButton = document.querySelector('.menu-toggle');
+        function toggleMenu() {
+            if (window.innerWidth <= 768) {
+                const isOpen = navLinks.classList.toggle('active');
+                menuButton.setAttribute('aria-expanded', String(isOpen));
+            }
+        }
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape' && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+                menuButton.setAttribute('aria-expanded', 'false');
+                menuButton.focus();
+            }
         });
     </script>
-        <script>
-    function toggleMenu() {
-        if (window.innerWidth <= 768) {
-            const navLinks = document.getElementById('nav-links');
-            navLinks.classList.toggle('active');
-        }
-    }
-</script>
 </body>
 </html>
