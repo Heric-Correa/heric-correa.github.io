@@ -87,6 +87,15 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
  #contact a { overflow-wrap:anywhere; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+.paper-links { display:flex; align-items:center; flex-wrap:wrap; gap:1.25rem; }
+.abstract-toggle { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; padding:0; border:0; background:transparent; color:var(--accent-color); font:inherit; cursor:pointer; }
+.abstract-toggle:hover { text-decoration:underline; text-underline-offset:4px; }
+.abstract-toggle span { font-size:1.1rem; font-weight:400; }
+.paper-abstract { margin:.6rem 0 .3rem; padding:1rem 1.2rem; border-left:2px solid var(--accent-color); background:var(--secondary-bg); font-size:.9rem; line-height:1.85; overflow-wrap:anywhere; }
+.paper-abstract[hidden] { display:none; }
+.paper-abstract p + p { margin-top:.8rem; }
+@media(max-width:600px) { .paper-abstract { padding:.85rem 1rem; font-size:.88rem; } }
 </style>
 </head>
 <body>
@@ -145,12 +154,14 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
                 <li>
                     <strong>Bounded Vertical Deviations and Irrational Circle Factors</strong>
                     <div class="paper-meta">With <a href="https://w3.impa.br/~alejandro/">Alejandro Kocsard</a></div>
-                    <div class="paper-links"><a href="https://arxiv.org/abs/2609.11627">arXiv</a></div>
+                    <div class="paper-links"><a href="https://arxiv.org/abs/2609.11627">arXiv</a> <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="abstract-1" id="abstract-button-1">Abstract <span aria-hidden="true">+</span></button></div>
+                    <div class="paper-abstract" id="abstract-1" role="region" aria-labelledby="abstract-button-1" lang="en" hidden><p>We prove that a homeomorphism of the two-torus in a Dehn twist homotopy class is a topological extension of an irrational circle rotation if and only if its vertical rotation set reduces to a single irrational number and the homeomorphism exhibits uniformly bounded rotational deviations in the vertical direction. This result has been previously obtained by the second author under an additional hypothesis about the geometry of the non-wandering set. We show that this hypothesis can be entirely dropped: the large-scale shear intrinsic to a Dehn twist eliminates the obstructions coming from the wandering set, which cannot be removed in the homotopy class of the identity. Finally, we prove that the factor is unique up to a circle rotation and is locally constant on the wandering set. Consequently, every connected component of the wandering set is contained in a single fiber, is itself a wandering domain and is either inessential or annular.</p></div>
                 </li>
                 <li>
                     <strong>Minimal dynamics with polynomial and intermediate complexity</strong>
                     <div class="paper-meta">With <a href="https://sites.google.com/view/lacerda">Gabriel Lacerda</a></div>
-                    <div class="paper-links"><a href="http://arxiv.org/abs/2611.13420">arXiv</a></div>
+                    <div class="paper-links"><a href="http://arxiv.org/abs/2611.13420">arXiv</a> <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="abstract-2" id="abstract-button-2">Abstract <span aria-hidden="true">+</span></button></div>
+                    <div class="paper-abstract" id="abstract-2" role="region" aria-labelledby="abstract-button-2" lang="en" hidden><p>We study how complicated the orbits of a minimal system can be when the topological entropy vanishes, by looking at the exact order of growth of the number of distinguishable orbit segments, and not only at its exponent. For a broad class of growth rates, including all polynomial ones, we construct minimal homeomorphisms of one-dimensional continua realizing them; in particular, two such systems may have the same polynomial entropy and yet incomparable growth. We also show that passing from a minimal subshift to the maps obtained by running its suspension flow for a fixed time only rescales time in the growth law, and we characterize exactly when this rescaling has no effect. Combined with a construction of Cassaigne, this yields minimal homeomorphisms of continua whose growth lies strictly between all polynomial and all exponential rates.</p></div>
                 </li>
             </ul>
             <h3>Published</h3>
@@ -159,7 +170,8 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
                 <li>
                     <strong>Polynomial Entropy and Rotation sets</strong>
                     <div class="paper-meta"><em>Arch. Math. </em>, 2026</div>
-                    <div class="paper-links"><a href="https://doi.org/10.1007/s00013-026-02286-3">Journal article</a></div>
+                    <div class="paper-links"><a href="https://doi.org/10.1007/s00013-026-02286-3">Journal article</a> <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="abstract-3" id="abstract-button-3">Abstract <span aria-hidden="true">+</span></button></div>
+                    <div class="paper-abstract" id="abstract-3" role="region" aria-labelledby="abstract-button-3" lang="en" hidden><p>We investigate the polynomial entropy of continuous maps on the <i>d</i>-dimensional torus 𝕋<sup><i>d</i></sup> (<i>d</i> ≥ 1) that are homotopic to the identity. We establish that if the associated rotation set of such a map contains more than a single point, then its polynomial entropy is at least 1. As a corollary, we show that for any orientation-preserving homeomorphism <i>f</i> on the 2-dimensional torus with polynomial entropy strictly less than 1, there exists some <i>q</i> ∈ ℕ such that the iterate <i>f</i><sup><i>q</i></sup> is a pseudo-rotation; that is, <i>f</i><sup><i>q</i></sup> is homotopic to the identity and its rotation set is a singleton.</p></div>
                 </li>
             </ul>
              <p class="category-label">Undergraduate research papers · In Portuguese</p>
@@ -167,12 +179,14 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
                 <li>
                     <strong>Equidistribuição e Lei de Benford em Progressões Geométricas.</strong>
                     <div class="paper-meta"><em>Revista de Matemática de Ouro Preto</em>, 2022</div>
-                    <div class="paper-links"><a href="https://periodicos.ufop.br/rmat/article/view/5576">Journal article</a></div>
+                    <div class="paper-links"><a href="https://periodicos.ufop.br/rmat/article/view/5576">Journal article</a> <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="abstract-4" id="abstract-button-4">Abstract <span aria-hidden="true">+</span></button></div>
+                    <div class="paper-abstract" id="abstract-4" role="region" aria-labelledby="abstract-button-4" lang="pt-BR" hidden><p>Neste trabalho, provamos que toda sequência formada pelas potências de um número natural (não nulo e diferente de qualquer potência de 10) começa com qualquer combinação finita de dígitos e satisfaz a Lei do Primeiro Dígito de Newcomb-Benford.</p></div>
                 </li>
                  <li>
                     <strong>Sobre a Existência de Medidas Invariantes que Minimizam a Ação de Mather.</strong>
                     <div class="paper-meta"><em>Revista de Matemática de Ouro Preto</em>, 2022</div>
-                    <div class="paper-links"><a href="https://periodicos.ufop.br/rmat/article/view/5132">Journal article</a></div>
+                    <div class="paper-links"><a href="https://periodicos.ufop.br/rmat/article/view/5132">Journal article</a> <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="abstract-5" id="abstract-button-5">Abstract <span aria-hidden="true">+</span></button></div>
+                    <div class="paper-abstract" id="abstract-5" role="region" aria-labelledby="abstract-button-5" lang="pt-BR" hidden><p>Em 1991, no seminal artigo, John Mather generaliza para dimensões altas a teoria que hoje é denominada teoria de Aubry-Mather. Em 1996, Ricardo Mañé traz uma nova abordagem ao problema fazendo avanços significativos para o entendimento global de sistemas Lagrangianos não-autônomos.</p><p>Neste trabalho, por meio de uma abordagem mista entre os trabalhos de: Ricardo Mañé, John Mather e de seus respectivos alunos Gonzalo Contreras e Alfonso Sorrentino será mostrado para Lagrangianos autônomos que cada nível de energia não vazio suporta pelo menos uma medida ergódica sobre as quais o funcional da ação de Mather é finita, além disso será provado a existência de medidas invariantes que minimizam a ação.</p></div>
                 </li>
             </ul>
         </section>
@@ -212,8 +226,8 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
     
             <strong> Upcoming events </strong>
             <ul class="custom-list">
-               <li> <a href="https://dinamica.uff.br/topdin-2027/" target="_blank">Workshop de Topologia & Dinâmica - TopDin 2027  </a> - UFF, Niterói-Brasil (Talk) </li>
-               <li> <a href="https://indico.ictp.it/event/11423" target="_blank">Surfaces in Trieste, Workshop on Two-Dimensional Dynamics  </a> - ICTP, Trieste-Itália (Poster) </li>
+               <li> <b>Speaker:</b> <a href="https://dinamica.uff.br/topdin-2027/" target="_blank">Workshop de Topologia & Dinâmica - TopDin 2027  </a> - UFF, Niterói-Brasil </li>
+               <li> <b>Poster: </b> <a href="https://indico.ictp.it/event/11423" target="_blank">Surfaces in Trieste, Workshop on Two-Dimensional Dynamics  </a> - ICTP, Trieste-Itália </li>
             </ul>   
             <strong> Past events </strong>
             
@@ -246,6 +260,15 @@ footer { text-align:center; padding:2rem 24px; background:var(--secondary-bg); f
     </footer>
 
     <script>
+        document.querySelectorAll('.abstract-toggle').forEach(function(button) {
+            button.addEventListener('click', function() {
+                const panel = document.getElementById(button.getAttribute('aria-controls'));
+                const expanded = button.getAttribute('aria-expanded') === 'true';
+                button.setAttribute('aria-expanded', String(!expanded));
+                panel.hidden = expanded;
+                button.querySelector('span').textContent = expanded ? '+' : '−';
+            });
+        });
         document.getElementById('year').textContent = new Date().getFullYear();
         const navLinks = document.getElementById('nav-links');
         const menuButton = document.querySelector('.menu-toggle');
